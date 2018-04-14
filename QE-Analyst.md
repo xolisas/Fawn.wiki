@@ -1,4 +1,4 @@
-###   **Theory Exercise Answers**
+###   **Answers**
 ***
 
 1. _Briefly explain the difference between a test case and a user story._ 
