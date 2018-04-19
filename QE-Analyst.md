@@ -19,4 +19,4 @@ _Within the  _SDLC_, testing can be started from the Requirements Gathering phas
 
 ### 5. For the practical exercise, what percentage of automation vs manual testing would be ideal?
 
-_Automation testing is good for large projects. For the sake of the practical assessment, I would say 100% automation is ideal because the tests that would be run for the assessment are repeated predefined actions._
+_Automation testing is good for large projects. For the sake of the practical assessment, I would say 70% automation is ideal because the tests that would be run for the assessment are repeated predefined actions. The 30% would then be dedicated to running the negative test that will not have predefined actions._
